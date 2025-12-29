@@ -8,5 +8,9 @@ export const appRoutes: Routes = [
     loadChildren: () => import('./home/home.routes').then(m => m.homeRoutes),
     component:AppLayoutComponent
   },
+  {
+  path: 'auth',
+    loadChildren: () => import('./auth/auth.module').then(m => m.AuthModule)
+  }
   
 ];

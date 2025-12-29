@@ -8,9 +8,9 @@ import { AccessComponent } from './access.component';
 @NgModule({
     imports: [
         CommonModule,
+        AccessComponent,
         AccessRoutingModule,
         ButtonModule
-    ],
-    declarations: [AccessComponent]
+    ]
 })
 export class AccessModule { }
